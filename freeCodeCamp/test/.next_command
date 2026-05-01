@@ -184,3 +184,4 @@ find -name header.png
 __vsc_prompt_cmd_original
 find -name footer.jpeg
 mv images/footer.jpeg client/assets/images
+find

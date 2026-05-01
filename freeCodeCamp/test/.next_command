@@ -75,3 +75,18 @@ ls --color=auto
 more index.jso
 more index.js
 cd ..
+cd
+cd ..
+cd has
+cd..
+__vsc_prompt_cmd_original
+cd/workspace /project/freeCodeCamp/node_modules/has
+cd/workspace/project/freeCodeCamp/node_modules/has
+cd
+cd
+cd has
+cd src
+cd node_modules
+cd /workspace/project/freeCodeCamp/node_modules/has
+pwd
+cd ..

@@ -91,3 +91,4 @@ cd /workspace/project/freeCodeCamp/node_modules/has
 pwd
 cd ..
 cd ../..
+ls --color=auto

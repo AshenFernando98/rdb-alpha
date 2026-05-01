@@ -160,3 +160,6 @@ find
 find client
 find --help
 find -name index.html
+find -name atyle.css
+find -name style.css
+find -name styles.css
